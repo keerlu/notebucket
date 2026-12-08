@@ -7,7 +7,7 @@ subtitle: "Let's make this a walking blog for a while"
 
 Let's make this a walking blog for a while, why not. I'm doing the [Capital Ring Walk](https://tfl.gov.uk/help-with-travel/ways-to-travel/capital-ring), a 78-mile loop of suburban London that passes through Clapton, near to where I live.
 
-I start on a dreary, inauspicious Sunday in December. The sun has presumably risen some time around 8am, but it's hard to tell. The first bit is a familiar walk down the Lea Navigation.
+I start with a 12 mile section from Clapton to Woolwich, on a dreary, inauspicious Sunday in December. The sun has presumably risen some time around 8am, but it's hard to tell. The first bit is a familiar walk down the Lea Navigation.
 
 ![Canal boats on the Lea](/content/images/2026/12/lea-river.jpg)
 

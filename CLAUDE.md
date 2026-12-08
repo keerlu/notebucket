@@ -21,14 +21,16 @@ npm start                # Eleventy dev server with live reload
 eleventy.config.js        # Collections, filters, passthrough config
 src/
   index.njk               # Home page (post list)
-  feed.njk                # Atom feed → /feed.xml
+  feed.njk                # Atom feed → /notebucket/rss.xml
+  rss-redirect.njk        # Copy of the feed at old Ghost URL /notebucket/rss/
+  notebucket.njk          # /notebucket/ → / redirect
   _data/site.js           # Global site metadata (title, description, url)
   _includes/layouts/
     base.njk              # Shell: <html>, header, nav, footer
     post.njk              # Single post (extends base)
     page.njk              # Ghost "page" type (extends base)
   posts/
-    posts.json            # Default layout + permalink for all posts
+    posts.11tydata.js     # Default layout, permalink, og_type + computed description for all posts
     *.md                  # One file per post, named YYYY-MM-DD-slug.md
   pages/
     pages.json            # Default layout + permalink for all pages
@@ -36,7 +38,10 @@ src/
   tags/
     index.njk             # /tags/ listing page
     tag.njk               # Paginated tag pages → /tags/<slug>/
+  content/images/YYYY/MM/ # Post images (passthrough-copied), referenced as /content/images/...
   css/style.css
+lib/
+  description.js          # Meta description: subtitle → excerpt → first paragraph
 ghost-migration/
   lucy-keer.ghost.2024-08-05-07-24-57.json  # Ghost export (gitignored)
   scripts/
@@ -52,13 +57,13 @@ ghost-migration/
 
 ### Permalinks
 
-Posts use the Ghost slug directly: `permalink: /{{ slug }}/`. This preserves any existing external links to the old Ghost site.
+Posts live under `/notebucket/`: `permalink: /notebucket/{{ slug }}/` (set in `src/posts/posts.11tydata.js`). This matches the old Ghost URLs, so existing external links keep working. Pages use `/{{ slug }}/`.
 
 ### Migration script details (`ghost-migration/scripts/migrate.js`)
 
 Reads `ghost-migration/lucy-keer.ghost.2024-08-05-07-24-57.json`. Key behaviours:
 - Strips internal Ghost tags (slugs starting with `hash-`)
-- Rewrites `__GHOST_URL__/notebucket/slug/` → `/slug/` and `__GHOST_URL__/` → `/`
+- Rewrites `__GHOST_URL__/notebucket/slug/` → `/notebucket/slug/` and `__GHOST_URL__/` → `/`
 - Uses the `html` field (rendered output), not `mobiledoc`/`lexical`
 - Pages go to `src/pages/`, posts go to `src/posts/` with a date prefix
 

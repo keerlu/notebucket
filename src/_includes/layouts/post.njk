@@ -25,4 +25,24 @@ layout: layouts/base.njk
   <div class="post-content">
     {{ content | safe }}
   </div>
+
+  {#- collections.posts is newest first, so the collection's "next" item is the older post -#}
+  {%- set olderPost = collections.posts | getNextCollectionItem -%}
+  {%- set newerPost = collections.posts | getPreviousCollectionItem -%}
+  {% if olderPost or newerPost %}
+    <nav class="post-nav" aria-label="More posts">
+      {% if olderPost %}
+        <a class="post-nav-prev" href="{{ olderPost.url }}" rel="prev">
+          <span class="post-nav-label">← Previous post</span>
+          <span class="post-nav-title">{{ olderPost.data.title }}</span>
+        </a>
+      {% endif %}
+      {% if newerPost %}
+        <a class="post-nav-next" href="{{ newerPost.url }}" rel="next">
+          <span class="post-nav-label">Next post →</span>
+          <span class="post-nav-title">{{ newerPost.data.title }}</span>
+        </a>
+      {% endif %}
+    </nav>
+  {% endif %}
 </article>

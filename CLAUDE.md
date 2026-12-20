@@ -50,6 +50,10 @@ ghost-migration/
   missing-pages/          # Unconverted .eml drafts
 ```
 
+### Post images
+
+Compress new photos with the `blog-images` skill (`.claude/skills/blog-images/SKILL.md`): 1600px long edge, quality 80, metadata stripped, saved to `src/content/images/YYYY/MM/`.
+
 ### Collections (eleventy.config.js)
 
 - `collections.posts` — all published posts, newest first

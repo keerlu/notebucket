@@ -3,6 +3,8 @@ title: "Capital Ring part 2: Woolwich to Eltham Palace"
 date: "2026-12-20T12:00:00.000Z"
 slug: "capital-ring-part-2-woolwich-to-eltham-palace"
 subtitle: "Less stinky than part 1"
+tags:
+  - "walking"
 ---
 
 The weather forecast this time was a mix of sun and showers, which is high-risk-high-reward weather. The good version is probably my favourite walking weather of all: constantly changing light, deep contrasts of sun and shadow, and maybe a rainbow or two. Whereas if you get the bad version, the showers merge into a single omnishower and you're just trudging through pissing rain all day. The forecast can't distinguish between these two scenarios, so you just have to go and find out.

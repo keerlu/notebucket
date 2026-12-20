@@ -3,6 +3,8 @@ title: "Capital Ring part 1: Clapton to Woolwich"
 date: "2026-12-07T12:00:00.000Z"
 slug: "capital-ring-part-1-clapton-to-woolwich"
 subtitle: "Let's make this a walking blog for a while"
+tags:
+  - "walking"
 ---
 
 Let's make this a walking blog for a while, why not. I'm doing the [Capital Ring Walk](https://tfl.gov.uk/help-with-travel/ways-to-travel/capital-ring), a 78-mile loop of suburban London that passes through Clapton, near to where I live.
